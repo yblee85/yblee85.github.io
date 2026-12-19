@@ -17,7 +17,7 @@ GEM
     connection_pool (3.0.3)
     csv (3.3.5)
     drb (2.2.3)
-    faraday (2.15.1)
+    faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -25,7 +25,7 @@ GEM
       net-http (~> 0.5)
     hashie (6.1.0)
       logger
-    json (3.2.0)
+    json (3.3.1)
     json-schema (5.2.2)
       addressable (~> 2.8)
       bigdecimal (~> 3.1)
@@ -49,7 +49,7 @@ GEM
     multi_xml (0.9.1)
       bigdecimal (>= 3.1, < 5)
     mustermann (3.1.1)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-protocol (0.4.0)
@@ -143,7 +143,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     version_gem (1.1.19)
     zeitwerk (2.7.5)
 
@@ -153,7 +153,7 @@ PLATFORMS
 
 DEPENDENCIES
   anthropic (~> 2.21.0)
-  faraday (~> 2.15)
+  faraday (~> 2.16)
   langchainrb (~> 0.19.5)
   minitest (~> 6.1)
   minitest-mock (~> 5.27)
